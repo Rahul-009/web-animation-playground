@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@font-face{
+  font-family: anzo1;
+  src: url('./assets/InterVariable-s.p.0r27kd5h06n72.woff2')
+}
+
+@font-face{
+  font-family: anzo2;
+  src: url('./assets/Ubuntu_Mono_bold-s.p.0_c25cd9jck4l.woff2')
+}
+
+@font-face{
+  font-family: anzo3;
+  src: url('./assets/SourceSansPro_Regular_ttf-s.p.0~_u57fu-gtq.woff2')
+}
+
+#page1-in{
+  perspective: 2000px;
+  position: relative;
+}
+
+#section2{
+  perspective: 1500px;
+  position: relative;
+}
+
+#tiltDiv{
+  width: fit-content;
+  transform: rotateY(50deg)
+}
+
+html, body{
+  height: 100%;
+  width: 100%;
+}
+
+.rotateText{
+  transform-origin: 100% 70%
+}
